@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/Users/devar/Downloads/telco-churn-prediction/mlruns/451564092621373218/4a915ef9f6bf46dda5eb3ef25305db46/artifacts
+end_time: 1755183647967
+entry_point_name: ''
+experiment_id: '451564092621373218'
+lifecycle_stage: active
+run_id: 4a915ef9f6bf46dda5eb3ef25305db46
+run_name: Logistic_Regression
+run_uuid: 4a915ef9f6bf46dda5eb3ef25305db46
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1755183638935
+status: 3
+tags: []
+user_id: devar

@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/Users/devar/Downloads/telco-churn-prediction/mlruns/451564092621373218/ae89139a01254de59fd5fa365a48a72d/artifacts
+end_time: 1755179417096
+entry_point_name: ''
+experiment_id: '451564092621373218'
+lifecycle_stage: active
+run_id: ae89139a01254de59fd5fa365a48a72d
+run_name: Random_Forest
+run_uuid: ae89139a01254de59fd5fa365a48a72d
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1755179412899
+status: 3
+tags: []
+user_id: devar
